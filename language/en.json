@@ -1,38 +1,6 @@
 {
   "enhancedcombathud-CoC7": {
-    "portraitConfig": {
-      "prepared": {
-        "label": "Prepared Spells",
-        "auto": "Auto Detect",
-        "preparedOnly": "Prepared Only",
-        "all": "All Spells"
-      }
-    },
     "Settings": {
-      "switchEquip": {
-        "name": "Auto Equip",
-        "hint": "Automatically equip/unequip items when switching sets"
-      },
-      "showWeaponsItems": {
-        "name": "Show Weapons in 'Use Item' Section",
-        "hint": "Show weapons in the 'Use Item' section. Usefull if your weapon slots are not enough"
-      },
-      "showClassActions": {
-        "name": "Show Class Actions",
-        "hint": "Show class actions in the Main Action bars"
-      },
-      "condenseClassActions": {
-        "name": "Condense Class Actions",
-        "hint": "If 'Show Class Actions' is enabled, condense class actions in pairs to save space"
-      },
-      "noAA": {
-        "name": "Don't Apply Active Effects",
-        "hint": "Don't apply active effects when using special actions. (requires refresh)"
-      },
-      "showSpecialActions": {
-        "name": "Show Basic Actions",
-        "hint": "Show basic actions in the Main Action section. (Dodge, Dash, Disengage, Hide, Ready, Shove)"
-      },
       "ShowSkills": {
         "name": "Show skills button",
         "descrp": "If a button for skills should be shown in the action group"
@@ -72,6 +40,9 @@
       },
       "minimize": {
         "name": "Minimize"
+      },
+      "reload": {
+        "tooltip": "Left/right click: add/remove 1 bullet. Shift + left/right click: reload/unload."
       }
     },
     "items": {
@@ -146,38 +117,16 @@
       "TechnologySkills": {
         "name": "Technological",
         "desc": "Technological Skills"
+      },
+      "OtherSkills": {
+        "name": "Other",
+        "desc": "Other"
       }
     },
     "types": {
       "item": {
         "item": "Use Item",
         "weapon": "Use Weapon"
-      }
-    },
-    "CHARAC": {
-      "STR": {
-        "tooltip": "Strength"
-      },
-      "CON": {
-        "tooltip": "Constitution"
-      },
-      "SIZ": {
-        "tooltip": "Size"
-      },
-      "DEX": {
-        "tooltip": "Dexterity"
-      },
-      "APP": {
-        "tooltip": "Appareance"
-      },
-      "INT": {
-        "tooltip": "Intelligence"
-      },
-      "POW": {
-        "tooltip": "Power"
-      },
-      "EDU": {
-        "tooltip": "Education"
       }
     },
     "tooltip": {
@@ -195,20 +144,13 @@
       },
       "damage": {
         "name": "Damage"
+      },
+      "ammo": {
+        "name": "Ammunition"
+      },
+      "quantity": {
+        "name": "Quantity"
       }
-    },
-    "skillProperties": {
-      "push": "Push",
-      "special": "Special",
-      "firearm": "Firearm",
-      "fighting": "Fighting",
-      "combat": "Fight",
-      "noadjustments": "No Adjustments",
-      "noxpgain": "No XP-Gain",
-      "requiresname": "Requires Name",
-      "keepbasevalue": "Keep Base Value",
-      "onlyone": "Only One",
-      "picknameonly": "Pick Name Only"
     }
   }
 }

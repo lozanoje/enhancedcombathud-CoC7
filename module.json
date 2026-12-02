@@ -10,6 +10,12 @@
             "flags": {
                 "github": "acd-jake"
             }
+        },
+        {
+            "name": "lozanoje",
+            "flags": {
+                "github": "lozanoje"
+            }
         }
     ],
     "languages": [
@@ -25,11 +31,10 @@
         },
         {
             "lang": "es",
-            "name": "Spanish",
+            "name": "Español",
             "path": "language/es.json"
         }
     ],
-    "scripts": [],
     "esmodules": [
         "scripts/settings.js",
         "scripts/cocui.js"
@@ -37,30 +42,33 @@
     "styles": [
         "styles/CoC7Custom.css"
     ],
-    "packs": [],
     "url": "#{URL}#",
     "download": "#{DOWNLOAD}#",
     "manifest": "#{MANIFEST}#",
-    "bugs": "https://github.com/acd-jake/enhancedcombathud-CoC7/issues",
+    "bugs": "https://github.com/lozanoje/enhancedcombathud-CoC7/issues",
     "allowBugReporter": true,
-      "relationships": {
+    "relationships": {
         "requires": [
             {
                 "id": "enhancedcombathud",
                 "type": "module",
-                "compatibility": {}
+                "compatibility": {
+                    "minimum": "3.1.0"
+                }
             }
         ],
         "systems": [
             {
                 "id": "CoC7",
                 "type": "system",
-                "compatibility": {}
+                "compatibility": {
+                    "minimum": "9.2"
+                }
             }
         ]
     },
     "compatibility": {
-        "minimum": "11",
-        "verified": "11"
+        "minimum": "14",
+        "verified": "14"
     }
 }

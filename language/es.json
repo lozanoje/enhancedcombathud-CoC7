@@ -1,38 +1,6 @@
 {
   "enhancedcombathud-CoC7": {
-    "portraitConfig": {
-      "prepared": {
-        "label": "Hechizos preparados",
-        "auto": "Autodetectar",
-        "preparedOnly": "Solo preparados",
-        "all": "Todos los hechizos"
-      }
-    },
     "Settings": {
-      "switchEquip": {
-        "name": "Autoequipar",
-        "hint": "Equipar/desequipar objetos cuando se cambie de conjunto"
-      },
-      "showWeaponsItems": {
-        "name": "Mostrar armas en la sección 'Usar objeto'",
-        "hint": "Mostrar armas en la sección 'Usar objeto'. Es útil si no se tienen suficientes huecos de armas"
-      },
-      "showClassActions": {
-        "name": "Mostrar acciones de clase",
-        "hint": "Mostrar acciones de clase en las barras de acciones principales"
-      },
-      "condenseClassActions": {
-        "name": "Recoger acciones de clase",
-        "hint": "Si se habilita 'Mostrar acciones de clase', recoger las acciones de clase en parejas para ahorrar espacio"
-      },
-      "noAA": {
-        "name": "No aplicar efectos activos",
-        "hint": "No aplicar efectos activos cuando se usen acciones especiales (requiere refrescar)"
-      },
-      "showSpecialActions": {
-        "name": "Mostrar acciones básicas",
-        "hint": "Mostrar acciones básicas en la sección de acciones principales (esquivar, correr, destrabar, ocultar, preparar, empujar)"
-      },
       "ShowSkills": {
         "name": "Mostrar botón de habilidades",
         "descrp": "Si se debe mostrar un botón de habilidades en el grupo de acciones"
@@ -72,6 +40,9 @@
       },
       "minimize": {
         "name": "Minimizar"
+      },
+      "reload": {
+        "tooltip": "Clic izquierdo/derecho: añadir/quitar 1 bala. Mayús + clic izquierdo/derecho: recargar/descargar."
       }
     },
     "items": {
@@ -146,38 +117,16 @@
       "TechnologySkills": {
         "name": "Tecnológicas",
         "desc": "Habilidades tecnológicas"
+      },
+      "OtherSkills": {
+        "name": "Otras",
+        "desc": "Otras"
       }
     },
     "types": {
       "item": {
         "item": "Usar objeto",
         "weapon": "Usar arma"
-      }
-    },
-    "CHARAC": {
-      "STR": {
-        "tooltip": "Fuerza"
-      },
-      "CON": {
-        "tooltip": "Constitución"
-      },
-      "SIZ": {
-        "tooltip": "Tamaño"
-      },
-      "DEX": {
-        "tooltip": "Destreza"
-      },
-      "APP": {
-        "tooltip": "Apariencia"
-      },
-      "INT": {
-        "tooltip": "Inteligencia"
-      },
-      "POW": {
-        "tooltip": "Poder"
-      },
-      "EDU": {
-        "tooltip": "Educación"
       }
     },
     "tooltip": {
@@ -195,20 +144,13 @@
       },
       "damage": {
         "name": "Daño"
+      },
+      "ammo": {
+        "name": "Munición"
+      },
+      "quantity": {
+        "name": "Cantidad"
       }
-    },
-    "skillProperties": {
-      "push": "Forzar",
-      "special": "Especial",
-      "firearm": "Arma de fuego",
-      "fighting": "Combatir",
-      "combat": "Combate",
-      "noadjustments": "Sin ajustes",
-      "noxpgain": "No ganancia PE",
-      "requiresname": "Nombre requerido",
-      "keepbasevalue": "Mantener valor base",
-      "onlyone": "Solo uno",
-      "picknameonly": "Solo escoger nombre"
     }
   }
 }

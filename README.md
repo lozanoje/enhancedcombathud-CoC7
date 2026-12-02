@@ -26,7 +26,10 @@ If the module [Torch](https://github.com/League-of-Foundry-Developers/torch) is 
 
 ![image](https://github.com/acd-jake/enhancedcombathud-CoC7/assets/67855941/2167720d-dc04-4e14-90c7-c4cb0eb433c1)
 
+## Compatibility
+This version (2.x) is for **Foundry VTT v14**, **Argon - Combat HUD (CORE) 3.1.0+** and the current **CoC7 system** (data-model based, 9.x). For Foundry v12 use the 1.x releases.
+
 ## Languages:
-The module contains an English and a German translation. If you want additional languages to be supported [let me know](https://github.com/acd-jake/enhancedcombathud-CoC7/issues).
+The module contains English, German and Spanish translations. If you want additional languages to be supported [let me know](https://github.com/acd-jake/enhancedcombathud-CoC7/issues).
 
 **If you have suggestions, questions, or requests for additional features please [let me know](https://github.com/acd-jake/enhancedcombathud-CoC7/issues).**
