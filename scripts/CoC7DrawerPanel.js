@@ -38,12 +38,7 @@ Hooks.on("argonInit", (CoreHUD) => {
         _category(label, buttons) {
             return {
                 gridCols: GRID_COLUMNS,
-                captions: [
-                    { label, align: "left" },
-                    { label: "%", align: "center" },
-                    { label: "½", align: "center" },
-                    { label: "⅕", align: "center" }
-                ],
+                captions: [{ label, align: "left" }],
                 buttons
             };
         }
@@ -51,14 +46,14 @@ Hooks.on("argonInit", (CoreHUD) => {
         /** Cuatro columnas: nombre y valor normal / dificil / extremo. */
         _rowButtons(name, value, roll) {
             const cell = (label, difficulty) => ({
-                label,
+                label: String(label),
                 onClick: (event) => roll(event, difficulty)
             });
             return [
                 cell(name, undefined),
-                cell(value, undefined),
-                cell(Math.floor(value / 2), 2),
-                cell(Math.floor(value / 5), 3)
+                cell(`${value} %`, undefined),
+                cell(`${Math.floor(value / 2)} %`, 2),
+                cell(`${Math.floor(value / 5)} %`, 3)
             ];
         }
 
@@ -67,9 +62,12 @@ Hooks.on("argonInit", (CoreHUD) => {
             const characteristics = this.actor.system.characteristics ?? {};
 
             return Object.keys(characteristics)
-                .map((key) => ({ key, label: game.i18n.localize(schema?.getField(key)?.label ?? key) }))
+                .map((key) => {
+                    const field = schema?.getField(key);
+                    return { key, name: game.i18n.localize(field?.hint ?? field?.label ?? key) };
+                })
                 .sort(compareByName)
-                .map(({ key, label }) => {
+                .map(({ key, name: label }) => {
                     const value = Number(characteristics[key].value) || 0;
                     const roll = (event, difficulty) => this.actor.characteristicCheck(
                         key,

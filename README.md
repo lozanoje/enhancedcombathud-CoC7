@@ -33,3 +33,7 @@ This version (2.x) is for **Foundry VTT v14**, **Argon - Combat HUD (CORE) 3.1.0
 The module contains English, German and Spanish translations. If you want additional languages to be supported [let me know](https://github.com/acd-jake/enhancedcombathud-CoC7/issues).
 
 **If you have suggestions, questions, or requests for additional features please [let me know](https://github.com/acd-jake/enhancedcombathud-CoC7/issues).**
+
+
+## Local testing
+`module.json` contains the placeholders `#{VERSION}#`, `#{URL}#`, `#{MANIFEST}#` and `#{DOWNLOAD}#`, which the release workflow replaces. To test a checkout directly in `Data/modules`, replace them with real values first (for example version `2.0.0`), otherwise Foundry v14 may reject the manifest.
