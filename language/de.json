@@ -1,44 +1,13 @@
 {
   "enhancedcombathud-CoC7": {
     "Settings": {
-      "switchEquip": {
-        "name": "Automatisches Ausrüsten",
-        "hint": "Automatisches ausrüsten/ablegen von Gegenständen beim Wechsel von Sets"
+      "ShowSkills": {
+        "name": "Zeige Fertigkeiten Knopf",
+        "descrp": "Ob ein Knopf für Fertigkeiten in der Aktionsgruppe angezeigt werden soll"
       },
-      "showWeaponsItems": {
-        "name": "Zeige Waffen im 'Gegenstand verwenden' Bereich",
-        "hint": "Zeigt die Waffen im 'Gegenstand verwenden' Bereich an. Nützlich wenn die Waffenplätze nicht ausreichen."
-      },
-      "noAA": {
-        "name": "Aktive Effekte nicht anwenden",
-        "hint": "Beim Einsatz einer Spezialaktion den aktiven Effekt nicht anwenden. (erfordert Aktualisierung)"
-      },
-			"ShowSkills" : {
-				"name"					: "Zeige Fertigkeiten Knopf",
-				"descrp"				: "Ob ein Knopf für Fertigkeiten in der Aktionsgruppe angezeigt werden soll"				
-			}
-    },
-    "itemconfig": {
-      "sets": {
-        "text": "Waffensets"
-      },
-      "set1p": {
-        "text": "Set 1 (Primär)"
-      },
-      "set2p": {
-        "text": "Set 2 (Primär)"
-      },
-      "set3p": {
-        "text": "Set 3 (Primär)"
-      },
-      "set1s": {
-        "text": "Set 1 (Sekundär)"
-      },
-      "set2s": {
-        "text": "Set 2 (Sekundär)"
-      },
-      "set3s": {
-        "text": "Set 3 (Sekundär)"
+      "ShowSkillsWithAttribs": {
+        "name": "Fertigkeiten mit Attributen anzeigen",
+        "descrp": "Fertigkeiten im Attribute-Menü anzeigen"
       }
     },
     "hud": {
@@ -62,6 +31,18 @@
       },
       "skills": {
         "name": "Fertigkeiten"
+      },
+      "reload": {
+        "tooltip": "Links-/Rechtsklick: 1 Kugel hinzufügen/entfernen. Shift + Links-/Rechtsklick: Nachladen/Entladen."
+      },
+      "charactersheet": {
+        "name": "Charakterbogen öffnen"
+      },
+      "initiativeroll": {
+        "name": "Initiative würfeln"
+      },
+      "minimize": {
+        "name": "Minimieren"
       }
     },
     "items": {
@@ -136,6 +117,10 @@
       "TechnologySkills": {
         "name": "Technologisch",
         "desc": ""
+      },
+      "OtherSkills": {
+        "name": "Sonstige",
+        "desc": "Sonstige"
       }
     },
     "types": {
@@ -144,44 +129,28 @@
         "weapon": "Waffe einsetzen"
       }
     },
-    "CHARAC": {
-      "STR": {
-        "tooltip": ""
+    "tooltip": {
+      "ammo": {
+        "name": "Munition"
       },
-      "CON": {
-        "tooltip": ""
+      "quantity": {
+        "name": "Menge"
       },
-      "SIZ": {
-        "tooltip": ""
+      "target": {
+        "name": "Ziel"
       },
-      "DEX": {
-        "tooltip": ""
+      "properties": {
+        "name": "Eigenschaften"
       },
-      "APP": {
-        "tooltip": ""
+      "damage": {
+        "name": "Schaden"
       },
-      "INT": {
-        "tooltip": ""
+      "range": {
+        "name": "Reichweite"
       },
-      "POW": {
-        "tooltip": ""
-      },
-      "EDU": {
-        "tooltip": ""
+      "toHit": {
+        "name": "Treffer"
       }
-    },
-    "skillProperties": {
-      "push": "Forciert",
-      "special": "Spezialisierung",
-      "firearm": "Schusswaffe",
-      "fighting": "Nahkampf",
-      "combat": "Kampf",
-      "noadjustments": "Nicht anpassbar",
-      "noxpgain": "Kein Erfahrungsgewinn",
-      "requiresname": "Erfordert Spezialisierung",
-      "keepbasevalue": "Basiert auf Bildung",
-      "onlyone": "Nur einmal wählbar",
-      "picknameonly": "Nur Namen wählbar"
     }
   }
 }

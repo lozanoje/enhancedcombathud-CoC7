@@ -1,0 +1,156 @@
+{
+  "enhancedcombathud-CoC7": {
+    "Settings": {
+      "ShowSkills": {
+        "name": "Mostrar botón de habilidades",
+        "descrp": "Si se debe mostrar un botón de habilidades en el grupo de acciones"
+      },
+      "ShowSkillsWithAttribs": {
+        "name": "Mostrar habilidades en las características",
+        "descrp": "Muestra las habilidades en el menú de características"
+      }
+    },
+    "hud": {
+      "actions": {
+        "name": "Acción"
+      },
+      "useitem": {
+        "name": "Usar objeto"
+      },
+      "specialaction": {
+        "name": "Gratis"
+      },
+      "pass": {
+        "name": "Pasar"
+      },
+      "endturn": {
+        "name": "Fin turno"
+      },
+      "inventory": {
+        "name": "Hoja"
+      },
+      "skills": {
+        "name": "Habilidades"
+      },
+      "initiativeroll": {
+        "name": "Tirar iniciativa"
+      },
+      "charactersheet": {
+        "name": "Abrir hoja de personaje"
+      },
+      "minimize": {
+        "name": "Minimizar"
+      },
+      "reload": {
+        "tooltip": "Clic izquierdo/derecho: añadir/quitar 1 bala. Mayús + clic izquierdo/derecho: recargar/descargar."
+      }
+    },
+    "items": {
+      "SanityCheck": {
+        "name": "Tirar Cordura",
+        "desc": ""
+      },
+      "LuckCheck": {
+        "name": "Tirar Suerte",
+        "desc": ""
+      },
+      "CthulhuMythosCheck": {
+        "name": "Tirar Mitos de Cthulhu",
+        "desc": ""
+      },
+      "DodgeCheck": {
+        "name": "Tirar Esquivar",
+        "desc": ""
+      },
+      "Skills": {
+        "name": "Habilidades",
+        "desc": "Abre/cierra el menú de habilidades y características"
+      },
+      "AcademicSkills": {
+        "name": "Académicas",
+        "desc": "Habilidades académicas"
+      },
+      "ArtCraftSkills": {
+        "name": "Artes y oficios",
+        "desc": "Habilidades de artes y oficios"
+      },
+      "AthleticSkills": {
+        "name": "Atléticas",
+        "desc": "Habilidades atléticas"
+      },
+      "DeceiveSkills": {
+        "name": "Engaño",
+        "desc": "Habilidades de engaño"
+      },
+      "MedicalSkills": {
+        "name": "Médicas",
+        "desc": "Habilidades médicas"
+      },
+      "NatureTransportSkills": {
+        "name": "Transporte y naturaleza",
+        "desc": "Habilidades de transporte y naturaleza"
+      },
+      "NoticeSkills": {
+        "name": "Percepción",
+        "desc": "Habilidades de percepción"
+      },
+      "PsychologySkills": {
+        "name": "Psicológicas",
+        "desc": "Habilidades psicológicas"
+      },
+      "ResearchSkills": {
+        "name": "Investigación",
+        "desc": "Habilidades de investigación"
+      },
+      "ScienceSkills": {
+        "name": "Ciencias",
+        "desc": "Habilidades de ciencias"
+      },
+      "SocialSkills": {
+        "name": "Sociales",
+        "desc": "Habilidades sociales"
+      },
+      "StealthSkills": {
+        "name": "Sigilo",
+        "desc": "Habilidades de sigilo"
+      },
+      "TechnologySkills": {
+        "name": "Tecnológicas",
+        "desc": "Habilidades tecnológicas"
+      },
+      "OtherSkills": {
+        "name": "Otras",
+        "desc": "Otras"
+      }
+    },
+    "types": {
+      "item": {
+        "item": "Usar objeto",
+        "weapon": "Usar arma"
+      }
+    },
+    "tooltip": {
+      "target": {
+        "name": "Objetivo"
+      },
+      "range": {
+        "name": "Alcance"
+      },
+      "properties": {
+        "name": "Propiedades"
+      },
+      "toHit": {
+        "name": "Impacto"
+      },
+      "damage": {
+        "name": "Daño"
+      },
+      "ammo": {
+        "name": "Munición"
+      },
+      "quantity": {
+        "name": "Cantidad"
+      }
+    }
+  }
+}

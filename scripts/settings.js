@@ -1,11 +1,10 @@
 import { ModuleName } from "./utils.js";
 
-Hooks.once("init", () => {  // game.settings.get(cModuleName, "")
-    //Settings
-    //world
+Hooks.once("init", () => {
+    // Foundry localiza automaticamente las claves i18n que se pasan en name/hint.
     game.settings.register(ModuleName, "ShowSkills", {
-        name: game.i18n.localize(ModuleName + ".Settings.ShowSkills.name"),
-        hint: game.i18n.localize(ModuleName + ".Settings.ShowSkills.descrp"),
+        name: `${ModuleName}.Settings.ShowSkills.name`,
+        hint: `${ModuleName}.Settings.ShowSkills.descrp`,
         scope: "client",
         config: true,
         type: Boolean,
@@ -14,13 +13,12 @@ Hooks.once("init", () => {  // game.settings.get(cModuleName, "")
     });
 
     game.settings.register(ModuleName, "ShowSkillsWithAttribs", {
-        name: game.i18n.localize(ModuleName + ".Settings.ShowSkillsWithAttribs.name"),
-        hint: game.i18n.localize(ModuleName + ".Settings.ShowSkillsWithAttribs.descrp"),
+        name: `${ModuleName}.Settings.ShowSkillsWithAttribs.name`,
+        hint: `${ModuleName}.Settings.ShowSkillsWithAttribs.descrp`,
         scope: "client",
         config: true,
         type: Boolean,
         default: false,
         requiresReload: true
     });
-
 });

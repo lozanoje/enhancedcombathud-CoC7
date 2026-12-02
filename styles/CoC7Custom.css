@@ -77,3 +77,40 @@
     background-size: 65% !important;
     background-position-y: top !important;
 }
+/* Retrato: indicadores de PV, COR y Suerte */
+.portrait-hud.coc7-portrait .player-buttons {
+    right: 0%;
+}
+
+.portrait-hud.coc7-portrait .coc7-portrait-stats {
+    position: absolute;
+    z-index: 1;
+}
+
+.portrait-hud.coc7-portrait .coc7-portrait-stats-left {
+    left: 0px;
+}
+
+.portrait-hud.coc7-portrait .coc7-portrait-stats-center {
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.portrait-hud.coc7-portrait .coc7-portrait-stats-right {
+    right: 0px;
+}
+
+.portrait-hud.coc7-portrait .coc7-portrait-stat {
+    padding-left: 0.35em;
+    padding-right: 0.35em;
+}
+
+.portrait-hud.coc7-portrait .coc7-portrait-stat .clickable {
+    cursor: pointer;
+}
+
+/* CoC7 no usa tiradas de salvacion contra la muerte con exitos/fallos */
+.portrait-hud.coc7-portrait .death-save-success,
+.portrait-hud.coc7-portrait .death-save-fail {
+    display: none;
+}

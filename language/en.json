@@ -1,41 +1,13 @@
 {
   "enhancedcombathud-CoC7": {
-    "portraitConfig": {
-      "prepared": {
-        "label": "Prepared Spells",
-        "auto": "Auto Detect",
-        "preparedOnly": "Prepared Only",
-        "all": "All Spells"
-      }
-    },
     "Settings": {
-      "switchEquip": {
-        "name": "Auto Equip",
-        "hint": "Automatically equip/unequip items when switching sets"
-      },
-      "showWeaponsItems": {
-        "name": "Show Weapons in 'Use Item' Section",
-        "hint": "Show weapons in the 'Use Item' section. Usefull if your weapon slots are not enough"
-      },
-      "showClassActions": {
-        "name": "Show Class Actions",
-        "hint": "Show class actions in the Main Action bars"
-      },
-      "condenseClassActions": {
-        "name": "Condense Class Actions",
-        "hint": "If 'Show Class Actions' is enabled, condense class actions in pairs to save space"
-      },
-      "noAA": {
-        "name": "Don't Apply Active Effects",
-        "hint": "Don't apply active effects when using special actions. (requires refresh)"
-      },
-      "showSpecialActions": {
-        "name": "Show Basic Actions",
-        "hint": "Show basic actions in the Main Action section. (Dodge, Dash, Disengage, Hide, Ready, Shove)"
-      },
       "ShowSkills": {
         "name": "Show skills button",
         "descrp": "If a button for skills should be shown in the action group"
+      },
+      "ShowSkillsWithAttribs": {
+        "name": "Show skills with Attributes",
+        "descrp": "Show skills in the Attributes drowdown"
       }
     },
     "hud": {
@@ -59,6 +31,18 @@
       },
       "skills": {
         "name": "Skills"
+      },
+      "initiativeroll": {
+        "name": "Roll Initiative"
+      },
+      "charactersheet": {
+        "name": "Open Character Sheet"
+      },
+      "minimize": {
+        "name": "Minimize"
+      },
+      "reload": {
+        "tooltip": "Left/right click: add/remove 1 bullet. Shift + left/right click: reload/unload."
       }
     },
     "items": {
@@ -71,7 +55,7 @@
         "desc": ""
       },
       "CthulhuMythosCheck": {
-        "name": "Chtulhu Mythos Check",
+        "name": "Cthulhu Mythos Check",
         "desc": ""
       },
       "DodgeCheck": {
@@ -83,88 +67,66 @@
         "desc": "Opens/closes the attribute & skill menu"
       },
       "AcademicSkills": {
-        "name": "Academic Skills",
-        "desc": ""
+        "name": "Academic",
+        "desc": "Academic Skills"
       },
       "ArtCraftSkills": {
-        "name": "Art and Craft Skills",
-        "desc": ""
+        "name": "Art and Craft",
+        "desc": "Art and Craft Skills"
       },
       "AthleticSkills": {
-        "name": "Athletic Skills",
-        "desc": ""
+        "name": "Athletic",
+        "desc": "Athletic Skills"
       },
       "DeceiveSkills": {
-        "name": "Deceive Skills",
-        "desc": ""
+        "name": "Deceive",
+        "desc": "Deceive Skills"
       },
       "MedicalSkills": {
-        "name": "Medical Skills",
-        "desc": ""
+        "name": "Medical",
+        "desc": "Medical Skills"
       },
       "NatureTransportSkills": {
-        "name": "Nature and Transport Skills",
-        "desc": ""
+        "name": "Nature and Transport",
+        "desc": "Nature and Transport Skills"
       },
       "NoticeSkills": {
-        "name": "Notice Skills",
-        "desc": ""
+        "name": "Notice",
+        "desc": "Notice Skills"
       },
       "PsychologySkills": {
-        "name": "Psychological Skills",
-        "desc": ""
+        "name": "Psychological",
+        "desc": "Psychological Skills"
       },
       "ResearchSkills": {
-        "name": "Research Skills",
-        "desc": ""
+        "name": "Research",
+        "desc": "Research Skills"
       },
       "ScienceSkills": {
-        "name": "Science Skills",
-        "desc": ""
+        "name": "Science",
+        "desc": "Science Skills"
       },
       "SocialSkills": {
-        "name": "Social Skills",
-        "desc": ""
+        "name": "Social",
+        "desc": "Social Skills"
       },
       "StealthSkills": {
-        "name": "Stealth Skills",
-        "desc": ""
+        "name": "Stealth",
+        "desc": "Stealth Skills"
       },
       "TechnologySkills": {
-        "name": "Technological Skills",
-        "desc": ""
+        "name": "Technological",
+        "desc": "Technological Skills"
+      },
+      "OtherSkills": {
+        "name": "Other",
+        "desc": "Other"
       }
     },
     "types": {
       "item": {
         "item": "Use Item",
         "weapon": "Use Weapon"
-      }
-    },
-    "CHARAC": {
-      "STR": {
-        "tooltip": ""
-      },
-      "CON": {
-        "tooltip": ""
-      },
-      "SIZ": {
-        "tooltip": ""
-      },
-      "DEX": {
-        "tooltip": ""
-      },
-      "APP": {
-        "tooltip": ""
-      },
-      "INT": {
-        "tooltip": ""
-      },
-      "POW": {
-        "tooltip": ""
-      },
-      "EDU": {
-        "tooltip": ""
       }
     },
     "tooltip": {
@@ -182,20 +144,13 @@
       },
       "damage": {
         "name": "Damage"
+      },
+      "ammo": {
+        "name": "Ammunition"
+      },
+      "quantity": {
+        "name": "Quantity"
       }
-    },
-    "skillProperties": {
-      "push": "Push",
-      "special": "Special",
-      "firearm": "Firearm",
-      "fighting": "Fighting",
-      "combat": "Fight",
-      "noadjustments": "No Adjustments",
-      "noxpgain": "No XP-Gain",
-      "requiresname": "Requires Name",
-      "keepbasevalue": "Keep Base Value",
-      "onlyone": "Only One",
-      "picknameonly": "Pick Name Only"
     }
   }
 }
