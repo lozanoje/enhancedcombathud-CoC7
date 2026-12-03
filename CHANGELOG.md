@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.0.1
+
+### Mejoras
+- El hueco del retrato pasa de 375×375 px (cuadrado) a proporción 3:4 (281×375 px), la de los retratos del sistema CoC7, para que no se recorte. El tamaño se ajusta con la variable CSS `--coc7-portrait-height`.
+- El panel de movimiento y los indicadores de PV/COR/Suerte se adaptan al nuevo ancho.
+
 ## 2.0.0 – Compatibilidad con Foundry v14
 
 **Requiere Foundry VTT v14, Argon – Combat HUD (CORE) ≥ 3.1.0 y el sistema CoC7 (9.x, modelos de datos v2).** Ya no funciona en v12/v13.

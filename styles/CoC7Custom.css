@@ -114,3 +114,33 @@
 .portrait-hud.coc7-portrait .death-save-fail {
     display: none;
 }
+
+/* Retrato 3:4
+   El sistema CoC7 usa retratos con proporcion 3:4 (ancho:alto) y Argon reserva un
+   hueco cuadrado de 375x375 px, con lo que el retrato se recortaba por arriba/abajo.
+   Para cambiar el tamano basta con modificar --coc7-portrait-height. */
+.extended-combat-hud {
+    --coc7-portrait-height: 375px;
+    --coc7-portrait-width: calc(var(--coc7-portrait-height) * 3 / 4);
+}
+
+.extended-combat-hud .portrait-hud.coc7-portrait {
+    flex: 0 0 auto;
+    height: var(--coc7-portrait-height);
+    min-height: var(--coc7-portrait-height);
+    width: var(--coc7-portrait-width);
+    min-width: var(--coc7-portrait-width);
+}
+
+/* El panel de movimiento esta posicionado respecto al ancho del retrato (375px en Argon) */
+.extended-combat-hud .movement-hud.movement-hud {
+    left: var(--coc7-portrait-width);
+}
+
+/* Con el retrato mas estrecho, PV / COR / Suerte necesitan ser algo mas compactos */
+.extended-combat-hud .portrait-hud.coc7-portrait .portrait-stat-block.coc7-portrait-stat {
+    font-size: 1rem;
+    padding: 0.5rem 0.35rem;
+    gap: 0.3ch;
+    white-space: nowrap;
+}
