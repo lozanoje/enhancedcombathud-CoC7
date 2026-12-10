@@ -2,6 +2,9 @@
 
 ## 2.0.1
 
+### Correcciones
+- `module.json`: eliminada la clave `allowBugReporter`, que Foundry v14 ya no reconoce.
+
 ### Mejoras
 - El hueco del retrato pasa de 375×375 px (cuadrado) a proporción 3:4 (281×375 px), la de los retratos del sistema CoC7, para que no se recorte. El tamaño se ajusta con la variable CSS `--coc7-portrait-height`.
 - El panel de movimiento y los indicadores de PV/COR/Suerte se adaptan al nuevo ancho.

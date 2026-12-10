@@ -46,7 +46,6 @@
     "download": "#{DOWNLOAD}#",
     "manifest": "#{MANIFEST}#",
     "bugs": "https://github.com/lozanoje/enhancedcombathud-CoC7/issues",
-    "allowBugReporter": true,
     "relationships": {
         "requires": [
             {
